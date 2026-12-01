@@ -1,0 +1,8 @@
+{
+  "files.associations": { "*.cpp": "cpp" },
+  "C_Cpp.debugShortcut": false,
+  "C_Cpp.default.macFrameworkPath": ["/System/Library/Frameworks"],
+  "files.exclude": { "**/build": true, "**/.DS_Store": true },
+  "task.autoDetect": "off",
+  "debug.onTaskErrors": "abort"
+}

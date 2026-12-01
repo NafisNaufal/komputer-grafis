@@ -20,13 +20,13 @@ The desktop releases include the Godot runtime. You can play them offline withou
 
 | Platform | Release | How to open it |
 | --- | --- | --- |
-| macOS, Apple Silicon and Intel | [Kostastrophe-macOS.zip](builds/Kostastrophe-macOS.zip) | Extract the archive and open `KOSTASTROPHE.app`. If the app is already extracted in `builds/`, open it directly. |
-| Windows x86-64 | [Kostastrophe.exe](builds/windows/Kostastrophe.exe) | Double-click the executable. |
-| Linux x86-64 | [Kostastrophe.x86_64](builds/linux/Kostastrophe.x86_64) | From the project folder, run the commands below. |
+| macOS, Apple Silicon and Intel | [Kostastrophe-macOS.zip](https://github.com/NafisNaufal/komputer-grafis/releases/latest/download/Kostastrophe-macOS.zip) | Extract the archive and open `KOSTASTROPHE.app`. |
+| Windows x86-64 | [Kostastrophe.exe](https://github.com/NafisNaufal/komputer-grafis/releases/latest/download/Kostastrophe.exe) | Double-click the executable. |
+| Linux x86-64 | [Kostastrophe.x86_64](https://github.com/NafisNaufal/komputer-grafis/releases/latest/download/Kostastrophe.x86_64) | Open a terminal in the download folder and run the commands below. |
 
 ```sh
-chmod +x builds/linux/Kostastrophe.x86_64
-./builds/linux/Kostastrophe.x86_64
+chmod +x Kostastrophe.x86_64
+./Kostastrophe.x86_64
 ```
 
 On macOS, the release uses an ad hoc signature. If macOS blocks a trusted copy, try opening it once, then use **System Settings → Privacy & Security → Open Anyway**. [Godot’s macOS launch guide](https://docs.godotengine.org/en/4.6/tutorials/export/running_on_macos.html)

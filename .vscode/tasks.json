@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "mkdir -p '${fileDirname}/build' && /usr/bin/clang++ -std=c++17 -g -Wno-deprecated-declarations '${file}' -framework GLUT -framework OpenGL -o '${fileDirname}/build/${fileBasenameNoExtension}'",
+      "options": { "cwd": "${fileDirname}" },
+      "problemMatcher": ["$gcc"],
+      "presentation": { "reveal": "silent", "clear": true },
+      "detail": "clang++ + GLUT/OpenGL frameworks"
+    },
+    {
+      "label": "build & run",
+      "type": "shell",
+      "command": "'${fileDirname}/build/${fileBasenameNoExtension}'",
+      "options": { "cwd": "${fileDirname}" },
+      "dependsOn": "build",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "clear": true },
+      "detail": "compile the active file, then launch it"
+    }
+  ]
+}
